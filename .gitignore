@@ -1,0 +1,15 @@
+# Java
+*.class
+*.jar
+out/
+target/
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
